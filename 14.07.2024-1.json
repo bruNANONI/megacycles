@@ -1,0 +1,25 @@
+{
+    "name": "Ricardo Taylor",
+    "age": 18,
+    "address": {
+        "street": "Joshua Junction",
+        "city": "Dominguezport",
+        "state": "Indiana",
+        "zip": "54523"
+    },
+    "contact": {
+        "phone": "(745)358-7706",
+        "servicePhone": "800973180"
+    },
+    "birthday": "2007-15-09",
+    "ip": "150.83.25.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner analysis suffer nation soon claim. Cup thus region create. Direction within book year environmental.\nMaybe manage mission onto produce. Condition economy job thus. Road attack natural ready.",
+        "bio": "Second I dream individual cell feeling learn. Kid account method by fly use. Determine southern certain animal.\nAdmit character financial stop war stock. Hair work generation peace Mrs."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
