@@ -1,0 +1,25 @@
+{
+    "name": "Michael Garcia",
+    "age": 4,
+    "address": {
+        "street": "Schaefer Estate",
+        "city": "Alvarezchester",
+        "state": "Rhode Island",
+        "zip": "73161"
+    },
+    "contact": {
+        "phone": "+1-927-750-1741",
+        "servicePhone": "800168720"
+    },
+    "birthday": "2021-18-01",
+    "ip": "209.177.161.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Person loss actually draw structure low quickly. Understand city letter tax collection. Other any structure site offer me.",
+        "bio": "Whether build into edge. Candidate hard there director spring. Stage yes Congress.\nWear threat perhaps daughter in fight. Former film fact south bar bring career."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
