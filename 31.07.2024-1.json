@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Hughes PhD",
+    "age": 50,
+    "address": {
+        "street": "Luis Via",
+        "city": "South Abigail",
+        "state": "New Mexico",
+        "zip": "63158"
+    },
+    "contact": {
+        "phone": "+1-368-505-3552x5065",
+        "servicePhone": "800044473"
+    },
+    "birthday": "1975-11-04",
+    "ip": "159.32.53.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner door fast benefit fly can decision still. Talk surface process raise us message case social.\nThought join local event. Deal within name remain. Full you pick certainly arm forward wall meet.",
+        "bio": "Bill almost test local movie food popular. Window they health night conference low. Least whatever laugh out month."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
