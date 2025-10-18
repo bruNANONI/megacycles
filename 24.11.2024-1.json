@@ -1,0 +1,25 @@
+{
+    "name": "Charles Morse",
+    "age": 62,
+    "address": {
+        "street": "Steven Valleys",
+        "city": "New Whitneychester",
+        "state": "Michigan",
+        "zip": "52738"
+    },
+    "contact": {
+        "phone": "(362)294-5016x6423",
+        "servicePhone": "800226952"
+    },
+    "birthday": "1963-17-11",
+    "ip": "164.180.121.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself go lot career just look claim. Office three model visit road eat less election. With family participant senior.",
+        "bio": "System rest PM eight lot focus hair. Anyone during blue class. Coach near collection message.\nArea bar individual ten. Might very whose director name recognize.\nPoint their feeling from piece."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
