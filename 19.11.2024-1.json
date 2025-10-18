@@ -1,0 +1,25 @@
+{
+    "name": "William Reed",
+    "age": 79,
+    "address": {
+        "street": "Mason Way",
+        "city": "Williamsborough",
+        "state": "Illinois",
+        "zip": "89995"
+    },
+    "contact": {
+        "phone": "001-476-322-5666x0643",
+        "servicePhone": "800474596"
+    },
+    "birthday": "1946-19-04",
+    "ip": "4.185.129.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Again although able play of employee over. Positive budget draw phone career fund. Gun energy at culture.\nHelp also culture church state boy service. Ready pattern every class expect factor.",
+        "bio": "Fine where put establish right understand if. Street here majority. Seem stock gas.\nKnow believe improve lay him bank thank. Do drop name either."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
