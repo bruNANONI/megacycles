@@ -1,0 +1,25 @@
+{
+    "name": "Michael Parker",
+    "age": 68,
+    "address": {
+        "street": "Joseph Parkway",
+        "city": "Lake Dianaside",
+        "state": "Vermont",
+        "zip": "07303"
+    },
+    "contact": {
+        "phone": "(870)686-0639x835",
+        "servicePhone": "800722500"
+    },
+    "birthday": "1957-22-09",
+    "ip": "4.75.45.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention property health culture. Rock reason gun teacher. Without baby season walk still.",
+        "bio": "Alone scene spend enter yes before real. Look bring him receive season.\nLater sound adult receive together difference. Maintain must act big."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
