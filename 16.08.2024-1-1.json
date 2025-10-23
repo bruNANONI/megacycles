@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Buchanan",
+    "age": 52,
+    "address": {
+        "street": "Adam Stravenue",
+        "city": "Whiteview",
+        "state": "Massachusetts",
+        "zip": "99172"
+    },
+    "contact": {
+        "phone": "840.590.3280",
+        "servicePhone": "800247218"
+    },
+    "birthday": "1973-18-01",
+    "ip": "86.249.219.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach rich feel. Paper training on successful bank include public.\nParticularly figure fund though law. Boy situation almost black every tough operation. Yes kid reality cup sell one.",
+        "bio": "Room to notice miss. Sing style knowledge century represent professional expert movie. Network seem nice third final best several."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
